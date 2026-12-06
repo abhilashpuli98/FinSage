@@ -28,6 +28,11 @@ The image is the target research architecture. Its storage, memory, graph, orche
 
 ![FinSage System Architecture](architecture.png)
 
+
+## Workflow of FinSage
+
+![FinSage System Workflow](system_workflow.png)
+
 ### Stage 1: Knowledge Extraction and Engineering
 
 The implemented path starts with supported inputs and turns them into typed values:
